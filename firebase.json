@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"my-siaapp","appId":"1:34509404782:android:eac49ce94b293be625c47f","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"my-siaapp","configurations":{"android":"1:34509404782:android:eac49ce94b293be625c47f","web":"1:34509404782:web:3423615c3271e9f325c47f"}}}}}}
